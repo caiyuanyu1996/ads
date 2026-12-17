@@ -13,6 +13,7 @@ A campaign is the hierarchy that turns a product into spend: account → campaig
 
 - [[campaign/account-campaign-set|Account, campaign, ad set]] — the levels, and what each one controls
 - [[campaign/targeting|Targeting]] — audience, interests, behavior, placement, and who you actually reach
+- [[campaign/keywords|Keywords and search terms]] — match types, intent groups, and negative keywords
 - [[campaign/budget-bidding|Budget and bidding]] — daily vs lifetime, bid strategy, and how spend is paced
 
 ## The split to keep straight

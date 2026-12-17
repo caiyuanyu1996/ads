@@ -27,4 +27,10 @@ Budget sets how fast spend can go; bidding sets what you're willing to pay for t
 - Spend burning out early in the day → budget or audience too narrow, or bid too high.
 - Under-delivery → audience too small, bid too low, or creative not approved/relevant.
 
+## Bid and objective together
+
+- A bid only makes sense against the event you optimize for: clicks, leads, or purchase value.
+- Cost cap / target CPA works once there are enough conversion events for the model to read; a new account with thin data should start on lowest cost and let it gather signals.
+- Target ROAS bids against [[numbers/conversion-value|conversion value]], so a wrong value target pulls the whole bid strategy off.
+
 Related: [[campaign/account-campaign-set|the campaign levels]], [[numbers/funnel-metrics|metrics]].

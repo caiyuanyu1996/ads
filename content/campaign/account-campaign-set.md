@@ -28,4 +28,8 @@ Most ad platforms use three levels below the account. Naming the level correctly
 
 If you need to change something independently, it belongs on the lower level that can stand alone. Bundling it higher means you can't run variations separately.
 
-Related: [[campaign/targeting|targeting]], [[campaign/budget-bidding|budget and bidding]].
+## Objective decides the layer
+
+The campaign objective sets what the system optimizes for: traffic, engagement, leads, or sales. Once the objective is fixed, the ad set carries the audience and budget share, and the ad carries the message. Switching objective mid-run resets what the delivery model is learning; start a new campaign when the goal changes.
+
+Related: [[campaign/targeting|targeting]], [[campaign/budget-bidding|budget and bidding]], [[numbers/conversion-value|conversion value]].

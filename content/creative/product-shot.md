@@ -27,4 +27,10 @@ The product shot answers "what is this and why does it look right." Two modes se
 - One frame, one main message. Extra props compete for the eye.
 - If a detail only matters close up, that's a second frame or a carousel slide, not the thumbnail.
 
+## Background and readability
+
+- Neutral or white background isolates the product for catalog and search use.
+- A real scene sets context and scale, but the product must still be the brightest, sharpest element.
+- Check the frame at thumbnail size: if the shape or key detail disappears there, the full-size detail isn't earning the click.
+
 Related: [[creative/format-specs|format and specs]], [[copy/feature-to-benefit|feature to benefit]].

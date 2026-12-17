@@ -29,4 +29,10 @@ The offer is the reason to act now; the CTA is the single action you ask for. We
 - Warm traffic → buy / inquire.
 - Mismatched CTA is a common cause of drop-off.
 
+## Offer checks
+
+- The price or deal the ad promises must match the landing page, or trust drops at checkout.
+- Urgency is real only when stock, time, or variant is genuinely limited; fake scarcity repeats and wears out.
+- Risk reduction answers the top objection: warranty, return window, fit guarantee, or support contact.
+
 Related: [[copy/feature-to-benefit|feature to benefit]], [[numbers/review-loop|review loop]].

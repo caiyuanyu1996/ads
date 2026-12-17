@@ -28,4 +28,10 @@ Short-form video is decided in the first second. The hook frame states the probl
 - Too many scenes, so the product never settles.
 - Offer buried at the very end where the view already dropped.
 
+## Retention read
+
+- Drop-off in the first seconds → the hook or the first frame failed to stop the scroll.
+- Drop-off mid-video → the proof didn't hold attention, or scenes changed too slowly.
+- Views through the end but no click → the offer or CTA was weak, not the video.
+
 Related: [[creative/format-specs|format and specs]], [[copy/headline-hook|headline and hook]].

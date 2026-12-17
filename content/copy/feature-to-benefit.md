@@ -30,4 +30,8 @@ A feature is what the product is; a benefit is what it does for the buyer. Ad co
 - Listing specs with no gain attached — the buyer still has to do the translation.
 - Vague benefit words ("premium," "best") that don't name a specific outcome.
 
+## Proof behind the benefit
+
+The benefit earns the claim; the feature backs it up. Add a concrete proof point when the benefit is easy to doubt: a material, a compatibility list, a number, or a comparison. The strongest ad line usually pairs one buyer-side gain with one feature that proves it.
+
 Related: [[copy/headline-hook|headline and hook]], [[creative/product-shot|product shot]].

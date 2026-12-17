@@ -8,10 +8,10 @@ Advertising and creative notes: campaign structure, targeting, ad copy and selli
 
 ## Start here
 
-- [[campaign/index|Campaign Structure]] — account, campaign, ad set; targeting, budget and bidding
+- [[campaign/index|Campaign Structure]] — account, campaign, ad set; targeting, keywords, budget and bidding
 - [[creative/index|Creative Assets]] — format and specs, product shot, video hook
 - [[copy/index|Copy & Selling Points]] — feature to benefit, headline, offer and CTA
-- [[numbers/index|Numbers & Review]] — funnel metrics, A/B tests, review loop
+- [[numbers/index|Numbers & Review]] — funnel metrics, conversion value, A/B tests, review loop
 
 ## How to read these notes
 

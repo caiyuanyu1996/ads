@@ -12,6 +12,7 @@ The numbers decide what keeps running. A launch produces impressions, clicks, co
 ## Notes
 
 - [[numbers/funnel-metrics|Funnel metrics]] — CTR, CPC, CPM, conversion rate, CPA, and what each one says
+- [[numbers/conversion-value|Conversion value and signals]] — what a result is worth, how value is assigned, and the signals the model reads
 - [[numbers/ab-test|A/B tests]] — one variable at a time, what to read, and when a result is real
 - [[numbers/review-loop|Review loop]] — what to keep, kill, or change after a run
 

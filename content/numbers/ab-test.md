@@ -29,4 +29,10 @@ An A/B test changes one variable at a time so the result can be attributed to th
 - Calling a winner after a short noisy run.
 - Mixing a creative change with an offer change, then crediting the wrong one.
 
+## When a result is real
+
+- Enough conversions or clicks per variant that the gap isn't just day-to-day noise.
+- The run covered a steady schedule; a weekend vs weekday split doesn't count as a clean test.
+- The metric was picked before the test, not swapped after seeing the numbers.
+
 Related: [[numbers/funnel-metrics|funnel metrics]], [[numbers/review-loop|review loop]].
